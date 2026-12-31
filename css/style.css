@@ -2,11 +2,11 @@
   color-scheme: dark;
 
   --color-background: #171614;
-  --color-text: #f4f0ea;
-  --color-muted: #aaa39a;
+  --color-surface: #24211e;
+  --color-text: #ffffff;
+  --color-muted: #b8afa5;
   --color-accent: #d66a36;
 }
-
 body {
   margin: 0;
   background-color: var(--color-background);
